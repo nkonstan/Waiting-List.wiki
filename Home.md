@@ -7,4 +7,4 @@ Django sets up an SQLite3 database when DATABASE_ENGINE and DATABASE_NAME are sp
 To add model data from the code to the database, use **python manage.py makemigrations** to make the model to database migrations and use **python manage.py migrate** to apply model data to the database.
 
 **To-Do:**
-1. Create secure user log-in.
+1. Make user log-in more secure.
