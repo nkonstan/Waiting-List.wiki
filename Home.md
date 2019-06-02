@@ -8,3 +8,4 @@ To add model data from the code to the database, use **python manage.py makemigr
 
 **To-Do:**
 1. Make user log-in more secure.
+2. Change entries order from alphabetical to date added.
