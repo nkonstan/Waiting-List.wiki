@@ -10,7 +10,7 @@ In order to view the waiting list in http://localhost:8000/waitinglist/: use *py
 
 In order to use the login interface, use **python manage.py createsuperuser** and follow the instructions. You will then be able to login on http://localhost:8000/waitinglist/
 
-In order to view the admin page, go to http://localhost:8000/admin/waitinglist/
+In order to view the entries on the admin page, go to http://localhost:8000/admin/waitinglist/
 
 **To-Do:**
 1. Make user log-in more secure.
